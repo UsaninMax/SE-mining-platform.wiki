@@ -1,1 +1,1 @@
-Stock exchange mining platform
+### Stock exchange mining platform
